@@ -1,0 +1,13 @@
+diff --git a/lib/helpers/combineURLs.js b/lib/helpers/combineURLs.js
+index 88634357..5f433342 100644
+--- a/lib/helpers/combineURLs.js
++++ b/lib/helpers/combineURLs.js
+@@ -7,6 +7,8 @@
+  * @param {string} relativeURL The relative URL
+  *
+  * @returns {string} The combined URL
++ *
++ * @example combineURLs('https://api.example.com/', '/users'); // 'https://api.example.com/users'
+  */
+ export default function combineURLs(baseURL, relativeURL) {
+   if (!relativeURL) {
